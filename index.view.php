@@ -6,11 +6,14 @@
     <title>Document</title>
 </head>
 <body>
-    <ul>
-        <?php  
-            echo $result();
-        
-        ?>
-    </ul>
+    <header>
+        <a href="/" style="text-decoration: none" aria-current="page">Home</a>
+        <a href="/contact.php">Contact</a>
+        <a href="/about.php">About</a>
+    </header>
+
+    <main>
+        <h1>Home</h1>
+    </main>
 </body>
 </html>
